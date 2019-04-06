@@ -9,3 +9,10 @@
 
 * [[開発方針]]
 </details>
+
+<details><summary>仕様関連</summary>
+
+* [[要求仕様の覚書]]
+* [[[仕様]ダメージ計算機能]]
+</details>
+
